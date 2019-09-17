@@ -14,7 +14,7 @@ First import the service using one of the release [binaries](https://github.com/
 Shuts down the NGdesktop client.
 
 ### executeCommand
-Execute a command 
+Executes a command async, the server side call will not block on this call.
 
 **Params**
 
