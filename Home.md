@@ -1,1 +1,23 @@
 Welcome to the ngdesktoputils wiki!
+
+This wiki provides comprehensive documentation for using the **ngdesktoputils** web-service.
+
+# Getting Started
+First import the service using one of the release [binaries](https://github.com/Servoy/ngdesktoputils/releases) or via Servoy's Web Package Manager.
+
+# Example Usage
+
+# API Documentation 
+
+## Method Summary
+### exit
+Shuts down the NGdesktop client.
+
+### executeCommand
+Execute a command 
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+program | string | Name of program to execute (i.e "cmd.exe") | Required
+args | array | Array of arguments to pass to program | Optional
