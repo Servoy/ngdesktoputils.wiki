@@ -1,6 +1,5 @@
-Welcome to the ngdesktoputils wiki!
+Welcome to the **ngdesktoputils** wiki! This wiki provides comprehensive documentation to using the **ngdesktoputils** web service. This service works with the NGDesktop Client as a bridge to execute client side calls from Servoy.
 
-This wiki provides comprehensive documentation for using the **ngdesktoputils** web-service.
 
 # Getting Started
 First import the service using one of the release [binaries](https://github.com/Servoy/ngdesktoputils/releases) or via Servoy's Web Package Manager.
