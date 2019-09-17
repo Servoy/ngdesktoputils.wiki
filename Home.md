@@ -24,7 +24,7 @@ program | string | Name of program to execute (i.e "cmd.exe") | Required
 args | array | Array of arguments to pass to program | Optional
 
 ### executeCommandSync
-This executes a command async and return the result of the stdout. This will also call reject when a error happens so the call will error out. (will not return correct).
+This executes a command and returns the result of the stdout. This will also call reject when a error happens so the call will error out. (will not return correct). Try to use the async executeCommand if you do not want blocking io.
 
 **Params**
 
