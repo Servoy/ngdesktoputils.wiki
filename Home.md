@@ -22,3 +22,13 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 program | string | Name of program to execute (i.e "cmd.exe") | Required
 args | array | Array of arguments to pass to program | Optional
+
+### executeCommandSync
+This executes a command async and return the result of the stdout. This will also call reject when a error happens so the call will error out. (will not return correct).
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+program | string | Name of program to execute (i.e "cmd.exe") | Required
+args | array | Array of arguments to pass to program | Optional
