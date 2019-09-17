@@ -11,7 +11,7 @@ First import the service using one of the release [binaries](https://github.com/
 
 ## Method Summary
 ### exit
-This will close the NGDesktop main application. Be sure to call this and after call application.exit() to close also the client directly itself.
+This will close the NGDesktop main application. Make sure to application.exit() first to also close the client before closing the desktop application.
 
 ### executeCommand
 Executes a command async, the server side call will not block on this call.
