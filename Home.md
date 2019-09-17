@@ -15,6 +15,7 @@ Shuts down the NGdesktop client.
 
 ### executeCommand
 Execute a command 
+
 **Params**
 
 Type | Name | Summary | Required
