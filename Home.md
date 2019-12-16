@@ -39,9 +39,10 @@ Write the specified text to the system's clipboard.
 
 Type | Name | Summary | Required
 --- | --- | --- | ---
-text | string | Text to be written on the clipboard | Required
+text | string | Text to be written in the clipboard | Required
 
 ### getClipboardContent
 Return the system's clipboard as string.
 
-
+### isNGDesktop
+Return whether application is running as NGDesktop or not.
