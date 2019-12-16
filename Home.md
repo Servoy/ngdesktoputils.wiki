@@ -31,3 +31,17 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 program | string | Name of program to execute (i.e "cmd.exe") | Required
 args | array | Array of arguments to pass to program | Optional
+
+### setClipboardContent
+Write the specified text to the system's clipboard.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+text | string | Text to be written on the clipboard | Required
+
+### getClipboardContent
+Return the system's clipboard as string.
+
+
