@@ -46,3 +46,25 @@ Return the system's clipboard as string.
 
 ### isNGDesktop
 Return whether application is running as NGDesktop or not.
+
+### printPDF
+Prints a pdf document specified by path. Optionally, specify printer or unix print options (lp command) or windows print options(SumatraPDF).
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | PDF to be printed | Required
+options | string | Printer name or Unix options (lp command) or windows options (SumatraPDF)
+
+### getPrinters
+Returns installed printers on local machine.
+
+### getDefaultPrinter
+Returns default printer on local machine.
+
+
+
+
+
+
