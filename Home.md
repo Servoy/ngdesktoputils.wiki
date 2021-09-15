@@ -55,7 +55,7 @@ Prints a pdf document specified by path. Optionally, specify printer or unix pri
 Type | Name | Summary | Required
 --- | --- | --- | ---
 path | string | PDF to be printed | Required
-options | string | Printer name or Unix options (lp command) or windows options (SumatraPDF)
+options | string | Printer name or Unix options (lp command) or windows options (SumatraPDF) | Optional
 
 ### getPrinters
 Returns installed printers on local machine.
