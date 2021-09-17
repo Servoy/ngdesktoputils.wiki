@@ -6,6 +6,25 @@ First import the service using one of the release [binaries](https://github.com/
 
 # Example Usage
 
+`        //print a pdf document to default system's printer `
+	`plugins.ngdesktoputils.printPDF("/Users/admin/Documents/myZebraFile.pdf");`
+
+	`//print a pdf document to the specified printer`
+	`const options = {`
+	    `printer: "Zebra"`
+	`}`
+	`plugins.ngdesktoputils.printPDF("/Users/admin/Documents/myZebraFile.pdf", options);`
+
+	`//print a pdf document with options: second page only on windows, and 2 page on one side for Unix like system`
+	`const options = {`
+	    `printer: "Zebra",`
+	    `unix: ["-o number-up=2"], `
+	    `win32: ['-print-settings "2"']`
+	`};`
+
+	`//For available options on Unix like systems check you system's lp manual (man lp)`
+	`//For available Windows options check the "Printing options" of the command-line arguments for SumatraPDF: https://www.sumatrapdfreader.org/docs/Command-line-arguments`
+
 # API Documentation 
 
 ## Method Summary
@@ -50,7 +69,10 @@ Return whether application is running as NGDesktop or not.
 ### printPDF
 Prints a pdf document specified by path. Optionally, specify printer or unix print options (lp command) or windows print options(SumatraPDF).
 Options are fully depending on operating system.
-For details click here: [Unix/Linux](https://www.npmjs.com/package/pdf-to-printer) / [Windows - command line arguments](https://www.sumatrapdfreader.org/docs/Command-line-arguments)
+
+For available options on Unix like systems check you system's lp manual (man lp)
+For available Windows options check the "Printing options" of the command-line arguments for SumatraPDF: https://www.sumatrapdfreader.org/docs/Command-line-arguments
+
 **Params**
 
 Type | Name | Summary | Required
